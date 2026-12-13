@@ -32,6 +32,7 @@
       "repo": "didactika/moodle-repository_multipicker",
       "kind": "plugin"
     },
+    {
       "repo": "didactika/file-manager-service",
       "kind": "service"
     },
